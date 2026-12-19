@@ -8,7 +8,16 @@ A public fund co-finances 20 AI pilots. Each installed service needs a current q
 
 [Run this lab](https://kimphuctran.github.io/public-investment-lab/) · [Download the standalone lab](https://github.com/kimphuctran/public-investment-lab/raw/refs/heads/master/index.html) · [Inspect the calculation](model.js) · [Check the examples](model.test.js)
 
+## Related manuscript
+
+*Public investment under revocable qualification: Co-financing, commitment release and review capacity*  
+Kim Phuc Tran · **Under review**
+
 [![Qualified services under two settlement rules in the interactive lab](preview.webp)](https://kimphuctran.github.io/public-investment-lab/)
+
+### Research origins
+
+The starting point is Kim Phuc Tran’s work evaluating research and innovation projects in Wallonia, which began in **2020**. The study asks what happens after an award. How many services can stay in operation when their authorisation needs periodic review?
 
 ## A first experiment
 
@@ -64,6 +73,7 @@ The standalone page embeds the same calculation as `model.js`. After editing the
 
 ## Related experiments in this repository
 
-- [Responsible AI in higher education](https://kimphuctran.github.io/public-investment-lab/experiments/responsible-ai-education/) · Can students gain AI skills while course oversight falls behind? [Source and assumptions](experiments/responsible-ai-education/)
+- [Responsible AI in higher education](https://kimphuctran.github.io/public-investment-lab/experiments/responsible-ai-education/) · Can students gain AI skills while course oversight falls behind? [Source and assumptions](https://github.com/kimphuctran/public-investment-lab/tree/master/experiments/responsible-ai-education)  
+  Related manuscript · [*Responsible AI Capability in Higher Education: A Human-Centered Learning Mechanics Framework for Curriculum Integration and Faculty Development*](https://github.com/kimphuctran/public-investment-lab/tree/master/experiments/responsible-ai-education#related-manuscript)
 
 [Browse all 17 interactive research labs](https://kimphuctran.github.io/public-investment-lab/experiments/)

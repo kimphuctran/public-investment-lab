@@ -8,7 +8,16 @@ Students check AI-generated designs against specifications. Faculty build the sa
 
 [Run this lab](https://kimphuctran.github.io/public-investment-lab/experiments/responsible-ai-education/) · [Download the standalone lab](https://github.com/kimphuctran/public-investment-lab/raw/refs/heads/master/experiments/responsible-ai-education/index.html) · [Inspect the calculation](model.js) · [Check the examples](model.test.js)
 
+## Related manuscript
+
+*Responsible AI Capability in Higher Education: A Human-Centered Learning Mechanics Framework for Curriculum Integration and Faculty Development*  
+Kim Phuc Tran · **Under review**
+
 [![Capability in student work and programme assessment in the interactive lab](preview.webp)](https://kimphuctran.github.io/public-investment-lab/experiments/responsible-ai-education/)
+
+### Research origins
+
+In **2021**, Kim Phuc Tran chaired the development of an AI and Data Science engineering programme at Dong A University. This study follows how students practise verification and how faculty build the same practice into assessment.
 
 ## A first experiment
 
