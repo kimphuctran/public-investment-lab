@@ -6,9 +6,9 @@
 
 A public fund co-finances 20 AI pilots. Each installed service needs a current qualification. Compare two rules for unused commitments as reviewers clear the queue and some qualifications lapse.
 
-[Download the standalone lab](https://github.com/kimphuctran/public-investment-lab/raw/refs/heads/master/index.html) · [Inspect the calculation](model.js) · [Check the examples](model.test.js)
+[Run this lab](https://kimphuctran.github.io/public-investment-lab/) · [Download the standalone lab](https://github.com/kimphuctran/public-investment-lab/raw/refs/heads/master/index.html) · [Inspect the calculation](model.js) · [Check the examples](model.test.js)
 
-[![Qualified services under two settlement rules in the interactive lab](preview.webp)](index.html)
+[![Qualified services under two settlement rules in the interactive lab](preview.webp)](https://kimphuctran.github.io/public-investment-lab/)
 
 ## A first experiment
 
@@ -61,3 +61,9 @@ node scenarios.test.js
 The standalone page embeds the same calculation as `model.js`. After editing the model, use `node sync.js` to refresh the embedded copy. The README table and screenshot reflect the original settings.
 
 [Explore the research software collection](https://sites.google.com/view/kim-phuc-tran#h.sgnovtza0enc)
+
+## Related experiments in this repository
+
+- [Responsible AI in higher education](https://kimphuctran.github.io/public-investment-lab/experiments/responsible-ai-education/) · Can students gain AI skills while course oversight falls behind? [Source and assumptions](experiments/responsible-ai-education/)
+
+[Browse all 17 interactive research labs](https://kimphuctran.github.io/public-investment-lab/experiments/)
