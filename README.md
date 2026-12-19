@@ -74,6 +74,7 @@ The standalone page embeds the same calculation as `model.js`. After editing the
 ## Related experiments in this repository
 
 - [Responsible AI in higher education](https://kimphuctran.github.io/public-investment-lab/experiments/responsible-ai-education/) · Can students gain AI skills while course oversight falls behind? [Source and assumptions](https://github.com/kimphuctran/public-investment-lab/tree/master/experiments/responsible-ai-education)  
-  Related manuscript · [*Responsible AI Capability in Higher Education: A Human-Centered Learning Mechanics Framework for Curriculum Integration and Faculty Development*](https://github.com/kimphuctran/public-investment-lab/tree/master/experiments/responsible-ai-education#related-manuscript)
+  Related manuscript · [*From AI literacy to responsible AI capability in higher education: Institutional conditions, human agency, and a testable framework*](https://github.com/kimphuctran/public-investment-lab/tree/master/experiments/responsible-ai-education#related-manuscript)  
+  Kim Duc Tran, Thi Anh Dao Nguyen and Kim Phuc Tran
 
 [Browse all 17 interactive research labs](https://kimphuctran.github.io/public-investment-lab/experiments/)

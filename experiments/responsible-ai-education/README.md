@@ -1,6 +1,6 @@
 # Responsible AI in higher education
 
-[Kim Phuc Tran](https://sites.google.com/view/kim-phuc-tran) · ENSAIT, Université de Lille · GEMTEX
+Kim Duc Tran · Thi Anh Dao Nguyen · [Kim Phuc Tran](https://sites.google.com/view/kim-phuc-tran)
 
 ## Can students gain AI skills while course oversight falls behind?
 
@@ -10,8 +10,8 @@ Students check AI-generated designs against specifications. Faculty build the sa
 
 ## Related manuscript
 
-*Responsible AI Capability in Higher Education: A Human-Centered Learning Mechanics Framework for Curriculum Integration and Faculty Development*  
-Kim Phuc Tran · **Under review**
+*From AI literacy to responsible AI capability in higher education: Institutional conditions, human agency, and a testable framework*  
+Kim Duc Tran, Thi Anh Dao Nguyen and Kim Phuc Tran · **Under review** · [SSRN preprint](https://doi.org/10.2139/ssrn.7571959)
 
 [![Capability in student work and programme assessment in the interactive lab](preview.webp)](https://kimphuctran.github.io/public-investment-lab/experiments/responsible-ai-education/)
 
@@ -35,7 +35,7 @@ Student capability grows and programme capability declines. Each group needs upt
 
 ## Research question and assumptions
 
-This exercise applies Human-Centered Learning Mechanics to two groups. It explores how access to relevant AI training, uptake in everyday work and barriers to responsible use jointly shape capability over time.
+The paper models capability with an upper bound. This exercise uses a simpler, unbounded equation to compare two groups. It explores how access to relevant AI training, uptake in everyday work and barriers to responsible use jointly shape capability over time.
 
 ```text
 R = χI / (D + 0.20)   •   dC/dt = 4R − 0.10C
