@@ -1,5 +1,7 @@
 # Responsible AI in higher education
 
+**English** · [Français](README.fr.md) · [Nederlands](README.nl.md) · [Tiếng Việt](README.vi.md)
+
 Kim Duc Tran · Thi Anh Dao Nguyen · [Kim Phuc Tran](https://sites.google.com/view/kim-phuc-tran)
 
 ## Can students gain AI skills while course oversight falls behind?
